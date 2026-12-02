@@ -4,8 +4,11 @@
 
 Ghostep is a one-tap 2D puzzle platformer made in Unity 6. The character runs by itself and the
 only thing you control is when it jumps. Every death leaves the body frozen where it died, as a
-platform for the next attempt, so failing is how you solve a level.
+platform for the next attempt, so failing is how you solve a level. There are 100 levels across
+ten worlds.
 
+**[Get it on Google Play](https://play.google.com/store/apps/details?id=com.exaltedlion.ghostep)**
+&nbsp;·&nbsp;
 **[▶ Play in your browser](https://alihamxamalik.github.io/Ghost-Jump-Game/)**
 &nbsp;·&nbsp;
 **[Download for Android](https://github.com/Alihamxamalik/Ghost-Jump-Game/releases/latest/download/Ghostep.apk)** (APK, 48 MB)
@@ -19,6 +22,7 @@ platform for the next attempt, so failing is how you solve a level.
 - [How it plays](#how-it-plays)
 - [Level elements](#level-elements)
 - [Levels](#levels)
+- [Skins, themes and stories](#skins-themes-and-stories)
 - [Game feel](#game-feel)
 - [Phones, tablets and browsers](#phones-tablets-and-browsers)
 - [How it's built](#how-its-built)
@@ -28,8 +32,9 @@ platform for the next attempt, so failing is how you solve a level.
 
 | Platform | How |
 |----------|-----|
-| **Browser** | [alihamxamalik.github.io/Ghost-Jump-Game](https://alihamxamalik.github.io/Ghost-Jump-Game/) in Chrome, Edge, Firefox or Safari on a computer, or on a phone held sideways. Progress is saved in the browser. The browser version is still 1.0 (five worlds); the APK is 1.1. |
-| **Android** | [Ghostep.apk](https://github.com/Alihamxamalik/Ghost-Jump-Game/releases/latest/download/Ghostep.apk) from the [latest release](https://github.com/Alihamxamalik/Ghost-Jump-Game/releases/latest). Android 7.0 or newer, on a phone, tablet or Android TV. |
+| **Google Play** | [Ghostep on Google Play](https://play.google.com/store/apps/details?id=com.exaltedlion.ghostep), the latest version, for phones, tablets and Android TV. |
+| **Browser** | [alihamxamalik.github.io/Ghost-Jump-Game](https://alihamxamalik.github.io/Ghost-Jump-Game/) in Chrome, Edge, Firefox or Safari on a computer, or on a phone held sideways. Progress is saved in the browser. The browser version is still 1.0 (five worlds). |
+| **Android** | [Ghostep.apk](https://github.com/Alihamxamalik/Ghost-Jump-Game/releases/latest/download/Ghostep.apk) from the [latest release](https://github.com/Alihamxamalik/Ghost-Jump-Game/releases/latest). An older build (1.1, six worlds) that installs without the store. Android 7.0 or newer. |
 
 
 | Input                          | Action |
@@ -41,9 +46,8 @@ platform for the next attempt, so failing is how you solve a level.
 
 **Installing the APK.** Open the downloaded file on the phone. The first time, Android asks you to
 allow installs from your browser or file manager. Allow it, then tap Install. Play Protect may say
-it doesn't recognise the developer and offer to scan the app first. Ghostep is also coming to
-Google Play. This APK is signed separately from the Play version, so uninstall one before
-installing the other.
+it doesn't recognise the developer and offer to scan the app first. This APK is signed separately
+from the Google Play version, so uninstall one before installing the other.
 
 This repository holds the playable builds and the media on this page. The Unity project itself is
 kept in a separate, private repository.
@@ -70,6 +74,8 @@ kept in a separate, private repository.
 - **Instant retry.** The runner is back at the start 0.3 seconds later. The ghosts stay.
 - **Ghosts are limited.** Each level allows between 1 and 4. Dying past the limit removes the oldest one.
 - **Restart** clears every ghost and resets the death count.
+- **Stuck?** The **?** button shows the level's hint. The first launch goes straight into level 1-1
+  and walks a new player through the first jump and the first ghost.
 
 Reaching the exit finishes the level. Stars compare your deaths with the level's par, the fewest
 deaths it can be finished with.
@@ -82,8 +88,8 @@ deaths it can be finished with.
 
 That is the tension the game is built on: you need ghosts to win, and every extra one costs a star.
 
-Levels unlock in order inside a world. World 2 opens at 15 stars, World 3 at 35, World 4 at 55,
-World 5 at 75 and World 6 at 95, so one-star clears are not enough to see everything.
+Levels unlock in order inside a world. World 2 opens at 15 stars, then each world needs 20 more:
+35, 55, 75, 95, 115, 135, 155 and 175 for World 10. One-star clears are not enough to see everything.
 
 ## Level elements
 
@@ -107,6 +113,13 @@ Each element is there because it changes what a ghost is good for.
 | Gravity well           | 6     | Pulls whatever dies in it down to the floor     | The ghost falls and stacks, making towers                  |
 | Wormhole               | 6     | Two linked portals                              | A ghost made in one comes out of its twin                  |
 | Star block             | 6     | Solid only while a ghost is near                | Lights it up as a platform                                 |
+| Spring                 | 7     | Launches the runner more than twice jump height | A ghost sitting on it jams it                              |
+| Tick and tock blocks   | 7     | Tick blocks are solid on even deaths, tock on odd | Every death swaps which ones you can stand on            |
+| Mirror                 | 8     | Every death also leaves a twin, mirrored across the room | One death makes two ghosts, and both count          |
+| Flip sign              | 8     | Turns the runner around                         | Lets a level run the same path twice                       |
+| Glass                  | 8     | Shatters when a ghost touches it                | Breaks walls and drops whatever stood on the pane          |
+| Water and currents     | 9     | Slows the runner and turns jumps into floaty leaps | A ghost floats as a raft and drifts with the current    |
+| Soul lantern           | 10    | The exit stays shut until every lantern is lit  | Only a ghost next to a lantern lights it                   |
 
 Hazards are red and orange and ghosts are cool blue, so danger and help read at a glance.
 
@@ -116,18 +129,44 @@ Each level is one screen with the whole puzzle visible from the start. The first
 shows a new element, the next ones require it, and later levels mix it with earlier ones. Par is in
 brackets.
 
-| #  | 1 Basement       | 2 Lab               | 3 Factory          | 4 Freezer          | 5 The Other Side       | 6 Observatory     |
-|----|------------------|---------------------|--------------------|--------------------|------------------------|-------------------|
-| 1  | First Steps (0)  | Stepping Stones (2) | Night Shift (0)    | Brain Freeze (1)   | Head Count (2)         | Falling Star (1)  |
-| 2  | Bed of Nails (1) | Thin Ice (0)        | Ferry (1)          | Detour (1)         | One Too Many (3)       | Long Drop (1)     |
-| 3  | Leg Up (1)       | Deep End (1)        | Firewall (1)       | Switchback (2)     | Haunted (1)            | Wormhole (1)      |
-| 4  | Too High (1)     | Hold the Door (1)   | Blink (0)          | Icicle Alley (0)   | Inchworm (3)           | Special Delivery (1)|
-| 5  | U-Turn (0)       | Lab Rat (2)         | Crossbeam (1)      | Umbrella (1)       | Point of No Return (2) | Stack Up (2)      |
-| 6  | Long Bed (2)     | Trapdoor (0)        | Wedge (1)          | Ice Sculpture (2)  | Déjà Vu (1)            | Constellation (1) |
-| 7  | Mind the Gap (1) | Double Lock (2)     | Jam (1)            | Pinball (2)        | Relay (2)              | Light the Way (2) |
-| 8  | Two Flights (2)  | Last Ghost (3)      | Catch the Bus (2)  | Cold Storage (2)   | Catch Yourself (1)     | Dark Matter (1)   |
-| 9  | Sawmill (0)      | No Footing (1)      | Two Birds (1)      | Black Ice (2)      | Afterimage (3)         | Far Light (2)     |
-| 10 | Last Step (2)    | Musical Chairs (3)  | Assembly Line (3)  | Avalanche (3)      | Last Light (4)         | Supernova (3)     |
+| #  | 1 Basement       | 2 Lab               | 3 Factory          | 4 Freezer          | 5 The Other Side       |
+|----|------------------|---------------------|--------------------|--------------------|------------------------|
+| 1  | First Steps (0)  | Stepping Stones (2) | Night Shift (0)    | Brain Freeze (1)   | Head Count (2)         |
+| 2  | Bed of Nails (1) | Thin Ice (0)        | Ferry (1)          | Detour (1)         | One Too Many (3)       |
+| 3  | Leg Up (1)       | Deep End (1)        | Firewall (1)       | Switchback (2)     | Haunted (1)            |
+| 4  | Too High (1)     | Hold the Door (1)   | Blink (0)          | Icicle Alley (0)   | Inchworm (3)           |
+| 5  | U-Turn (0)       | Lab Rat (2)         | Crossbeam (1)      | Umbrella (1)       | Point of No Return (2) |
+| 6  | Long Bed (2)     | Trapdoor (0)        | Wedge (1)          | Ice Sculpture (2)  | Déjà Vu (1)            |
+| 7  | Mind the Gap (1) | Double Lock (2)     | Jam (1)            | Pinball (2)        | Relay (2)              |
+| 8  | Two Flights (2)  | Last Ghost (3)      | Catch the Bus (2)  | Cold Storage (2)   | Catch Yourself (1)     |
+| 9  | Sawmill (0)      | No Footing (1)      | Two Birds (1)      | Black Ice (2)      | Afterimage (3)         |
+| 10 | Last Step (2)    | Musical Chairs (3)  | Assembly Line (3)  | Avalanche (3)      | Last Light (4)         |
+
+| #  | 6 Observatory | 7 Clock Tower | 8 Hall of Mirrors | 9 Sunken Ship | 10 Lantern Keep |
+|----|---|---|---|---|---|
+| 1 | Falling Star (2) | Wind-Up (0) | Reflection (2) | Splash (0) | First Light (1) |
+| 2 | Long Drop (2) | Tick Tock (2) | Odd One Out (2) | Raft (1) | Twin Flames (2) |
+| 3 | Wormhole (2) | Jammed (2) | Wrong Way (1) | Driftwood (1) | Lighthouse (2) |
+| 4 | Special Delivery (3) | Landing Gear (2) | Glass Floor (1) | Logjam (2) | Far Flame (2) |
+| 5 | Stack Up (3) | Second Hand (3) | Double Trouble (1) | Shipwreck (2) | Reflection of Light (2) |
+| 6 | Constellation (2) | Half Past (3) | Looking Glass (1) | Ghost Ship (2) | Gate of Souls (3) |
+| 7 | Light the Way (2) | Overwound (3) | Shatterpoint (2) | Pileup (2) | Well of Light (2) |
+| 8 | Dark Matter (2) | Cuckoo (3) | Carousel (1) | Riptide (2) | Acid Lamps (3) |
+| 9 | Far Light (2) | Midnight (3) | Smoke and Mirrors (1) | Hull Breach (3) | Haunted Lanterns (3) |
+| 10 | Supernova (3) | Clockwork (3) | Grand Illusion (2) | Davy Jones' Locker (3) | Final Flame (3) |
+
+Worlds 9 and 10 download the first time you open them, so the app itself stays small.
+
+## Skins, themes and stories
+
+- **Skins.** 46 looks for the runner, built from a kit of bodies, faces, hats and effects. Many are
+  earned by finishing worlds. Tap a skin to try it on, tap again to wear it.
+- **Themes.** Eight themes repaint the whole game, including Painted, Classic, Haunted Graveyard and
+  Retro Pixel (a live pixel-art screen filter). The menus show a preview before you switch.
+- **Comics.** A short painted comic plays at the end of each world. The Gallery keeps every one you
+  have unlocked, to read again.
+- **Menus.** The menus are rooms of a haunted house, with a rail on the left for Home, Worlds,
+  Skins, Themes, Gallery and Settings.
 
 ## Game feel
 
@@ -158,8 +197,6 @@ The game is landscape on every device, and nothing in it assumes a 16:9 screen.
 - **Android TV, gamepads and keyboards.** Every menu works with a D-pad, stick or arrow keys, with a
   glowing ring on the selected button. On a TV the game is in the TV launcher and needs only the
   remote, and the interface shrinks evenly to stay clear of edges a TV may crop.
-- **Themes and skins.** A Store screen swaps the look (Painted, Classic, Haunted Graveyard, or Retro
-  Pixel, a live pixel-art screen filter) and the runner's skin, separately.
 - **In a browser** the game fills the window at any size, with a fullscreen button, and asks a phone
   held upright to turn sideways.
 
@@ -168,9 +205,9 @@ The game is landscape on every device, and nothing in it assumes a 16:9 screen.
 | | |
 |---|---|
 | Engine    | Unity 6 (6000.0.81f1), 2D URP 17 |
-| Packages  | Input System, 2D Tilemap with Rule Tiles, TextMesh Pro, Unity Test Framework |
-| Platforms | Android (IL2CPP, ARM64) and WebGL |
-| Code      | About 3,000 lines of game code, 3,300 of editor tooling and 950 of tests. No third-party plugins |
+| Packages  | Input System, 2D Tilemap with Rule Tiles, TextMesh Pro, Addressables, Unity Purchasing, Unity Test Framework |
+| Platforms | Android and Android TV (IL2CPP, ARM64) and WebGL |
+| Code      | About 14,600 lines of game code, 7,900 of editor tooling and 5,900 of tests |
 
 ### One scene, data-driven levels
 
@@ -311,31 +348,33 @@ replay the solution against the real physics, and fails if the level isn't finis
 its par number of deaths. If a level or the jump tuning changes in a way that breaks a level, the
 test for that level goes red.
 
-The suite has 74 play mode tests:
+The suite has about 250 tests:
 
-- **50 level tests**, one per level, as described above.
-- **11 gameplay tests**: the ghost freezes at the exact death position, the respawn takes under
-  half a second, the ghost limit, restart, pause, the two crumbling-block rules, the flow from boot to
-  the first level, and input. The input tests press a virtual mouse and a virtual touchscreen: a
-  press on empty space must jump, and a press on the pause button must pause and never jump.
-- **8 mechanic tests**, one for each new element: a ghost rides a moving platform, plugs a laser,
-  jams a press, freezes into a wall and catches an icicle; a spirit gate opens only at its exact
-  count; a haunted runner comes back on its newest ghost; and an echo replays its run, then holds a
-  button where it died.
-- **2 screen tests**: the UI and the level both keep clear of a phone's camera cutout.
-- **3 progression tests**: the star rule, saving and reloading, and the unlock rules.
+- **100 level tests**, one per level, as described above.
+- **A test for every element**: a ghost rides a moving platform, plugs a laser, jams a press and a
+  spring, floats as a raft, lights a lantern; a spirit gate opens only at its exact count; a mirror
+  makes its twin; and so on through all ten worlds.
+- **Gameplay and input**: the ghost freezes at the exact death position, the respawn time, the ghost
+  limit, restart and pause. Virtual mouse and touchscreen presses check that a tap on empty space
+  jumps and a tap on a button never does.
+- **Screens and devices**: the UI and the level keep clear of a phone's camera cutout, and every
+  menu works with a gamepad or TV remote.
+- **Progress and items**: stars, saving and reloading, unlocks, skins, themes, downloads and the
+  first-launch tutorial.
 
-### Generated art and audio
+### Art and audio
 
-The art and audio are placeholders generated by editor code: sprites are drawn from signed-distance
-shapes, and the sound effects and music loops are synthesised straight to WAV. One menu command
-rebuilds the art, audio, prefabs, levels and scenes, and others build the APK and the web version.
+The game started with placeholder art drawn by editor code from signed-distance shapes, so every
+level was playable before any art existed. The final painted art (backgrounds, tiles, characters,
+menus and comics) was made with AI image tools from written briefs and cut into sprites by scripts.
+The sound effects and music loops are still synthesised straight to WAV by editor code. One menu
+command rebuilds the art, audio, prefabs, levels and scenes, and others build the Android app and
+the web version.
 
 ## What's next
 
-- The Google Play release, now in closed testing as Ghostep, for phones and Android TV.
-- A 30-second playable ad cut from the same project.
-- Final art and audio in place of the generated placeholders.
+- Version 1.3, with the redesigned menus shown in the screenshots above.
+- An updated browser version with all ten worlds.
 
 ## Author
 
