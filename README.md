@@ -52,11 +52,11 @@ kept in a separate, private repository.
 
 | | |
 |---|---|
-| ![Main menu](docs/screenshots/menu.png) | ![Level select with five worlds](docs/screenshots/level-select.png) |
-| ![Mind the Gap (1-7): a ghost frozen on a saw over a pit](docs/screenshots/mind-the-gap.png) | ![No Footing (2-9): a ghost on crumbling blocks over acid](docs/screenshots/no-footing.png) |
-| ![Assembly Line (3-10): a ghost plugging a laser, another jamming a press](docs/screenshots/assembly-line.png) | ![Avalanche (4-10): falling icicles and a ghost frozen in place](docs/screenshots/avalanche.png) |
-| ![Afterimage (5-9): The Other Side, where echoes replay your last run](docs/screenshots/afterimage.png) | ![Last Light (5-10): a spirit gate and a climb of ghosts](docs/screenshots/last-light.png) |
-| ![Level complete screen](docs/screenshots/level-complete.png) | ![Settings, with the privacy policy link](docs/screenshots/settings.png) |
+| ![Main menu in the Haunted Graveyard theme](docs/screenshots/menu.png) | ![The same menu in the Painted theme](docs/screenshots/menu-painted.png) |
+| ![Level select: one world per page, levels on a path](docs/screenshots/level-select.png) | ![Level complete: three stars for finishing at par](docs/screenshots/level-complete.png) |
+| ![Mind the Gap (1-7): a ghost frozen on a saw over a pit](docs/screenshots/mind-the-gap.png) | ![Assembly Line (3-10): a ghost plugging a laser, another jamming a press](docs/screenshots/assembly-line.png) |
+| ![Avalanche (4-10): falling icicles and a ghost frozen in place](docs/screenshots/avalanche.png) | ![Supernova (6-10): the Observatory's wormholes and star blocks](docs/screenshots/supernova.png) |
+| ![Skins: try on a skin, then wear it](docs/screenshots/skins.png) | ![Themes: preview a theme before you switch](docs/screenshots/themes.png) |
 
 ## How it plays
 
