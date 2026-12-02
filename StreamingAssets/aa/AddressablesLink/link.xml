@@ -1,0 +1,72 @@
+<linker>
+  <assembly fullname="GhostJump, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="GhostJump.CutsceneData" preserve="all" />
+    <type fullname="GhostJump.Door" preserve="all" />
+    <type fullname="GhostJump.ExitDoor" preserve="all" />
+    <type fullname="GhostJump.GravityWell" preserve="all" />
+    <type fullname="GhostJump.Hazard" preserve="all" />
+    <type fullname="GhostJump.LevelRoot" preserve="all" />
+    <type fullname="GhostJump.Mirror" preserve="all" />
+    <type fullname="GhostJump.SkinData" preserve="all" />
+    <type fullname="GhostJump.SkinEffect" preserve="all" />
+    <type fullname="GhostJump.SoulLantern" preserve="all" />
+    <type fullname="GhostJump.Spinner" preserve="all" />
+    <type fullname="GhostJump.SpiritGate" preserve="all" />
+    <type fullname="GhostJump.ThemeData" preserve="all" />
+    <type fullname="GhostJump.ThemedSprite" preserve="all" />
+    <type fullname="GhostJump.Water" preserve="all" />
+    <type fullname="GhostJump.WorldPack" preserve="all" />
+    <type fullname="GhostJump.Wormhole" preserve="all" />
+    <type fullname="GhostJump.CutsceneData/Panel" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.WorldLook" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.WorldPack/Level" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.SkinGlow" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.SkinMotion" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.SkinSweep" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.Unlock" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.AccessoryMotion" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.SkinAccessory" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.SpriteOverride" preserve="nothing" serialized="true" />
+    <type fullname="GhostJump.ThemeOverlay" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.2D.Tilemap.Extras, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.RuleTile" preserve="all" />
+    <type fullname="UnityEngine.RuleTile/TilingRule" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.GridModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Grid" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.Physics2DModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider2D" preserve="all" />
+    <type fullname="UnityEngine.CircleCollider2D" preserve="all" />
+    <type fullname="UnityEngine.CompositeCollider2D" preserve="all" />
+    <type fullname="UnityEngine.Rigidbody2D" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TilemapModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Tilemaps.Tilemap" preserve="all" />
+    <type fullname="UnityEngine.Tilemaps.TilemapCollider2D" preserve="all" />
+    <type fullname="UnityEngine.Tilemaps.TilemapRenderer" preserve="all" />
+  </assembly>
+</linker>

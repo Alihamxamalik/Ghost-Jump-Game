@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "246592199724",
+    "firebase_url": "https://transware-1564560784210.firebaseio.com",
+    "project_id": "transware-1564560784210",
+    "storage_bucket": "transware-1564560784210.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:246592199724:android:6e911c2c35b9f2c7abc589",
+        "android_client_info": {
+          "package_name": "com.exaltedlion.ghostep"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "246592199724-t0m4mnp3bg1i9ho4mahld78ocsmn874b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVW4PCSukwGF4QCiQxjn105GOF57AKXfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "246592199724-jmd7htg90vua2nsramtdkuophd4ick00.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
