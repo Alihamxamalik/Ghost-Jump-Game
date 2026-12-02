@@ -33,7 +33,7 @@ ten worlds.
 | Platform | How |
 |----------|-----|
 | **Google Play** | [Ghostep on Google Play](https://play.google.com/store/apps/details?id=com.exaltedlion.ghostep), the latest version, for phones, tablets and Android TV. |
-| **Browser** | [alihamxamalik.github.io/Ghost-Jump-Game](https://alihamxamalik.github.io/Ghost-Jump-Game/) in Chrome, Edge, Firefox or Safari on a computer, or on a phone held sideways. Progress is saved in the browser. The browser version is still 1.0 (five worlds). |
+| **Browser** | [alihamxamalik.github.io/Ghost-Jump-Game](https://alihamxamalik.github.io/Ghost-Jump-Game/) in Chrome, Edge, Firefox or Safari on a computer, or on a phone held sideways. Progress is saved in the browser. All ten worlds, with no downloads or purchases. |
 | **Android** | [Ghostep.apk](https://github.com/Alihamxamalik/Ghost-Jump-Game/releases/latest/download/Ghostep.apk) from the [latest release](https://github.com/Alihamxamalik/Ghost-Jump-Game/releases/latest). An older build (1.1, six worlds) that installs without the store. Android 7.0 or newer. |
 
 
@@ -374,7 +374,6 @@ the web version.
 ## What's next
 
 - Version 1.3, with the redesigned menus shown in the screenshots above.
-- An updated browser version with all ten worlds.
 
 ## Author
 
