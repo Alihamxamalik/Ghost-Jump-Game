@@ -121,11 +121,24 @@
     questions are handled through Google Play. Nothing in the Game requires a purchase.</p>
 
   <h2>Analytics and crash reporting</h2>
-  <p>The Game uses Google Firebase Analytics and Firebase Crashlytics to understand how the Game is
-    played and to find out when it crashes. These receive events such as a level being started or
-    finished, a device identifier, technical details about your device, and, when the Game crashes,
-    a technical report of what the Game was doing at the time. We use this only to fix problems and
-    improve the Game. Google handles it under the
+  <p>The Game uses <strong>GameAnalytics</strong>, and <strong>Google Firebase Analytics</strong> and
+    <strong>Firebase Crashlytics</strong>, to understand how the Game is played and to find out when
+    it crashes. They receive:</p>
+  <ul>
+    <li>gameplay events: a level being started, completed or failed, how long it took, how many times
+      you died and what caused each death, which tutorial steps you saw, and when you restart a
+      level;</li>
+    <li>the fact that a purchase completed, with the item, price and currency, but never your payment
+      details;</li>
+    <li>a device identifier generated for analytics, and technical details about your device such as
+      model, operating system version, country and language;</li>
+    <li>when the Game crashes, a technical report of what it was doing at the time, including the
+      level you were on.</li>
+  </ul>
+  <p>These events describe how the Game is played, not who you are: they never include your name, your
+    saved game file, purchase receipts or anything you type. We use them only to fix problems and
+    improve the Game. GameAnalytics handles this information under the
+    <a href="https://gameanalytics.com/privacy/">GameAnalytics Privacy Policy</a>, and Google under the
     <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
   <h2>Information we don't ask for</h2>
@@ -182,6 +195,8 @@
       <a href="https://policies.google.com/privacy">privacy policy</a></li>
     <li><strong>Unity Ads</strong> (advertising) &mdash;
       <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy</a></li>
+    <li><strong>GameAnalytics</strong> (analytics) &mdash;
+      <a href="https://gameanalytics.com/privacy/">privacy policy</a></li>
     <li><strong>Google Firebase</strong> (analytics and crash reporting) &mdash;
       <a href="https://policies.google.com/privacy">privacy policy</a></li>
     <li><strong>Google Play Billing</strong> (purchases) &mdash;
